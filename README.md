@@ -24,7 +24,7 @@ flowchart LR
 
 ## 🗓️ Departure Board
 
-<p align="center"><img src="./board.svg" width="300" alt="TrackBuddy: live. Chemist OS: ongoing. Event Pro, Auto Trust, Hostel Ops and Task Manager: completed. TrackBuddy and Chemist OS use TypeScript, TSX, Vite, Docker and PostgreSQL; the others use JavaScript, JSX, Vite and MongoDB." /></p>
+<p align="center"><img src="./board.svg" width="100%" alt="TrackBuddy: live. Chemist OS: ongoing. Event Pro, Auto Trust, Hostel Ops and Task Manager: completed. TrackBuddy and Chemist OS use TypeScript, TSX, Vite, Docker and PostgreSQL; the others use JavaScript, JSX, Vite and MongoDB." /></p>
 
 ## 🧳 What's in my luggage
 
