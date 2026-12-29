@@ -12,15 +12,7 @@ I'm a full-stack developer who takes ideas all the way to real users. My biggest
 
 ## 🚌 Inside TrackBuddy
 
-```mermaid
-flowchart LR
-    A([🛰️ Bus GPS location]) -- GSM --> B[(☁️ Server + PostgreSQL)]
-    R([🗺️ Route management]) --> B
-    B --> C([📍 Live tracking])
-    B --> G([⭕ Geofence])
-    G --> S([🚏 Stop alerts])
-    S --> P([🔔 Push notifications])
-```
+<p align="center"><img src="./trackbuddy.svg" width="100%" alt="TrackBuddy flow: bus GPS location goes over GSM to a server with PostgreSQL. The server sends data to route management, and sends data to the frontend app for live tracking, and to a geofence, which triggers stop alerts and push notifications. Live tracking and push notifications reach users." /></p>
 
 ## 🗓️ Departure Board
 
